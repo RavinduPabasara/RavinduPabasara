@@ -1,8 +1,8 @@
 # Hi, I'm Pabasara Karunarathna 👋
 
-**AI/ML Engineer at Purepitch** · BSc (Hons) in Artificial Intelligence, University of Moratuwa (Second Class Upper, 2026) · Matara, Sri Lanka
+**AI/ML Engineer at PurePitch** · BSc (Hons) in Artificial Intelligence, University of Moratuwa (Second Class Upper, 2026) · Matara, Sri Lanka
 
-I build production LLM systems for the music industry: multi-agent chatbots, natural-language analytics, MCP integrations, agentic forecasting and AI video generation. I joined Purepitch as an intern and was promoted to engineer after six months.
+I build production LLM systems for the music industry: multi-agent chatbots, natural-language analytics, MCP integrations, agentic forecasting and AI video generation. I joined PurePitch as a Machine Learning Intern and was promoted to engineer after six months.
 
 Outside work I build open-source tools that put **Sinhala** on the AI map. My [tokenizer study](https://github.com/RavinduPabasara/tokscope/tree/main/study) found that Sinhala costs **2.26× more GPT-4o tokens** than English for the same content.
 
